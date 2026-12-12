@@ -32,6 +32,9 @@ jobs:
           - os: macOS-latest
             arch: x86
           - os: windows-latest
+          # no 32-bit binaries for Julia prereleases
+          - version: 'pre'
+            arch: x86
     steps:
       - uses: actions/checkout@v7
       - uses: julia-actions/setup-julia@v3
