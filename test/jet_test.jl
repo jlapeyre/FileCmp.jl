@@ -24,7 +24,7 @@ const SKIP_REP_TESTS = [
 
 function analyze_package(package_name=package_to_analyze)
     result = report_package(
-        string(package_name); report_pass=JET.BasicPass(), ignored_modules=( # TODO fix issues with these modules or report them upstrem
+        package_name; ignored_modules=( # TODO fix issues with these modules or report them upstrem
         #                AnyFrameModule(Base),
     )
     )
